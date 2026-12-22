@@ -1,0 +1,15 @@
+{
+  "name": "typescript-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript learning examples by Raju Sharma",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "example": "tsx"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

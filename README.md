@@ -1,16 +1,31 @@
 # TypeScript Learning
 
-TypeScript learning repository — practice code and notes while learning TypeScript.
+Small runnable TypeScript examples I wrote while learning the language.
+Each file in `examples/` is self-contained and prints its result.
 
-## 🛠️ Tech Stack
+## Examples
 
-- **Language:** TypeScript
+| File | Topic |
+|---|---|
+| `examples/01-types.ts` | Basic types, inference, unions, tuples |
+| `examples/02-interfaces.ts` | Interfaces and optional fields |
+| `examples/03-functions.ts` | Typed functions, defaults, rest params |
+| `examples/04-generics.ts` | Generic functions |
+| `examples/05-classes.ts` | Classes, `private`, `readonly`, getters |
+| `examples/06-enums-and-literals.ts` | Enums and literal types |
+| `examples/07-utility-types.ts` | `Partial`, `Pick`, `Record`, `Omit` |
+| `examples/08-async.ts` | Typed promises, async/await, errors |
 
-## 📌 Notes
+## Run
 
-Practice files will be added here as learning progresses.
+```bash
+npm install
+npm run typecheck              # tsc --noEmit over all examples
+npm run example examples/01-types.ts
+npm run build                  # compiles examples/ into dist/
+```
 
-## 👤 Author
+## Author
 
 **Raju Sharma** — B.Tech CSE '27, Delhi, India
 
